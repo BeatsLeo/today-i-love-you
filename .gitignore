@@ -1,0 +1,3 @@
+# Keep the large private originals (including the video) in the local workspace.
+# The website uses optimized, metadata-stripped copies in assets/gallery/.
+/images/

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9f4">
+  <meta name="description" content="给王怡览的小小宇宙：相册、情书、甜蜜游戏与无限偏爱。">
+  <title>今天也喜欢你 · 王怡览专属</title>
+  <link rel="icon" href="assets/heart.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="gallery.js" defer></script>
+  <script src="script.js" defer></script>
+  <script src="interactions.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="今天也喜欢你，返回顶部">
+      <span class="brand-icon" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none"><path d="M20 33C12 28 5 21 5 13.8 5 6.5 15 3.5 20 12c5-8.5 15-5.5 15 1.8C35 21 28 28 20 33Z" fill="currentColor"/><path d="m14 20 4 4 8-9" stroke="#fff9f4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span>小苦瓜甜甜屋<span class="brand-dot">.</span><small>LOVE, EVERY DAY</small></span>
+    </a>
+    <nav class="nav" aria-label="网站导航">
+      <a href="#album">心动相册</a>
+      <a href="#play">甜蜜乐园</a>
+      <a href="#coupons">约会券</a>
+    </nav>
+    <div class="header-note"><span aria-hidden="true">✦</span> 王怡览专属 · 认真营业</div>
+  </header>
+  <main id="main">
+    <section class="hero section-shell" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE LOVE LETTER</p>
+        <div class="hero-greeting"><span id="heroGreeting">王怡览</span>同学，请签收 💌</div>
+        <h1 id="hero-title">今天，也<br><span class="accent">最喜欢你。</span><svg class="title-swish" viewBox="0 0 281 20" aria-hidden="true"><path d="M3 15C78 1 183-1 278 5M78 16c40-5 78-7 114-6" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/></svg></h1>
+        <div class="nickname-tags"><span>🥒 苦瓜脸</span><span>🍰 好吃鬼</span><span>♥ 我的偏爱</span></div>
+        <p class="hero-description">苦瓜脸有糖，好吃鬼有饭。<br>宇宙那么大，偏偏把最喜欢的那一小份，留给你。</p>
+        <div class="hero-actions">
+          <button class="button primary" id="openLetter"><span aria-hidden="true">♡</span> 拆开你的专属情书</button>
+          <a class="button text-button" href="#album">看看被收藏的你 <span aria-hidden="true">✧</span></a>
+        </div>
+        <p class="hero-footnote"><span aria-hidden="true">♥</span> 无论今天怎么样，你都值得被好好爱着。</p>
+      </div>
+      <div class="hero-art">
+        <div class="art-halo"></div>
+        <img class="hero-envelope" src="assets/love-letter.svg" alt="一封粉红色的信，装着爱心、花朵、星星和一张写着 YOU ARE MY FAVORITE 的卡片" width="640" height="620">
+        <a class="hero-polaroid" href="#album" aria-label="前往王怡览的心动相册">
+          <span class="photo-tape" aria-hidden="true"></span>
+          <img src="assets/gallery/photo-01-thumb.jpg" alt="王怡览的第一张收藏照片" width="210" height="280">
+          <span>my favorite person ♡</span>
+        </a>
+        <span class="art-sticker">100%<br><small>心动成分</small></span>
+        <span class="art-caption">WITH ALL MY LOVE <span>♡</span></span>
+      </div>
+    </section>
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-inner"><span>小苦瓜也值得甜甜的</span><b>✦</b><span>好吃鬼投喂中</span><b>♡</b><span>今天也最喜欢王怡览</span><b>✦</b><span>小苦瓜也值得甜甜的</span><b>♡</b><span>好吃鬼投喂中</span><b>✦</b><span>今天也最喜欢王怡览</span></div>
+    </div>
+    <section class="section-shell album-section" id="album" aria-labelledby="album-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> THE LITTLE THINGS I KEEP</p><h2 id="album-title">把你收藏进<br class="mobile-break"><span class="accent">每个今天。</span></h2></div>
+        <p>有些瞬间，忍不住想按下暂停。<br>这里是我的王怡览专属收藏夹。</p>
+      </div>
+      <div class="album-shell" id="galleryCarousel" role="region" aria-roledescription="轮播相册" aria-label="王怡览的心动相册" tabindex="0">
+        <div class="album-main">
+          <div class="album-stage">
+            <div class="album-stage-top"><span>MY LITTLE UNIVERSE</span><span id="galleryNumber">01 / 18</span></div>
+            <button type="button" class="album-photo" id="albumPhoto" aria-label="放大当前照片">
+              <img id="galleryImage" src="assets/gallery/photo-01.jpg" alt="王怡览的收藏照片 1" loading="lazy">
+              <span class="album-zoom">⤢ 点击放大</span>
+            </button>
+            <div class="album-stage-bottom"><span>♡ 只属于我的喜欢</span><span>FILM / 35MM</span></div>
+          </div>
+          <div class="album-side">
+            <p class="eyebrow"><span class="eyebrow-line"></span> YOU, THROUGH MY EYES</p>
+            <span class="album-big-number" id="albumBigNumber">01<span>.</span></span>
+            <h3>我眼里的你</h3>
+            <p class="album-caption" id="galleryCaption">先把这份可爱，好好收藏起来。</p>
+            <div class="album-progress" aria-hidden="true"><div id="albumProgress"></div></div>
+            <div class="album-controls">
+              <button type="button" class="album-round" id="galleryPrev" aria-label="上一张照片">‹</button>
+              <button type="button" class="album-play" id="galleryToggle" aria-pressed="true" aria-label="暂停自动轮播"><span id="galleryPlayIcon" aria-hidden="true">Ⅱ</span><span id="galleryPlayText">暂停</span></button>
+              <button type="button" class="album-round" id="galleryNext" aria-label="下一张照片">›</button>
+              <button type="button" class="album-heart" id="galleryFavorite" aria-label="收藏当前照片" aria-pressed="false">♡</button>
+            </div>
+            <p class="album-meta"><span id="galleryStatus" role="status" aria-live="polite">相册已准备好</span><span id="favoriteCount">已收藏 0 张</span></p>
+            <p class="album-tip">可以左右滑动照片、点缩略图，或用键盘 ← / → 切换。</p>
+          </div>
+        </div>
+        <div class="film-strip" id="galleryThumbnails" aria-label="选择照片"></div>
+        <p class="album-note">每一张都是一份小小的收藏。自动播放可随时暂停，收藏状态仅保存在当前设备。</p>
+      </div>
+    </section>
+    <section class="play-section" id="play" aria-labelledby="play-title">
+      <div class="section-shell play-inner">
+        <div class="section-heading">
+          <div><p class="eyebrow"><span class="eyebrow-line"></span> BITTER OR SWEET, STILL YOU</p><h2 id="play-title">小苦瓜的<span class="accent">甜蜜乐园。</span></h2></div>
+          <p>欢迎好吃鬼光临！今日糖分不限量，偏爱永久免费。</p>
+        </div>
+        <div class="play-grid">
+          <article class="sweetness-card">
+            <p class="game-kicker">苦瓜脸补给站 <span>无压力模式</span></p>
+            <div class="sweetness-art" id="sweetnessArt" aria-hidden="true"><span class="sweetness-emoji" id="sweetnessEmoji">🥒</span><span class="sweetness-spark">✦</span><span class="sweetness-heart">♡</span></div>
+            <h3>给小苦瓜加点甜</h3>
+            <p id="sweetnessMessage" class="sweetness-message" aria-live="polite">不需要立刻开心，只要收下我给你的五颗糖。</p>
+            <div class="sweetness-level" id="sweetnessLevel" aria-label="甜度补给 0 / 5"><span>♡</span><span>♡</span><span>♡</span><span>♡</span><span>♡</span></div>
+            <button type="button" class="button primary" id="sweetnessButton"><span aria-hidden="true">♡</span> 加一颗糖</button>
+            <button type="button" class="quiet-button" id="sweetnessReset" hidden>再玩一次</button>
+          </article>
+          <article class="memory-card">
+            <div class="memory-intro">
+              <div><p class="game-kicker">好吃鬼专属游戏</p><h3>甜品找朋友</h3><p>翻开两张相同的甜品，集齐四对，解锁隐藏奖励。</p></div>
+              <div class="game-score"><span id="matchCount">0/4</span><small>找到的甜品</small></div>
+            </div>
+            <div class="memory-grid" id="memoryGrid" role="group" aria-label="甜品配对游戏"></div>
+            <div class="game-bottom">
+              <p id="gameMessage" aria-live="polite">点开一张小糖纸，开始找甜品吧。</p>
+              <button type="button" class="quiet-button" id="restartGame">重新洗牌</button>
+            </div>
+            <button class="button primary game-reward" type="button" id="openReward" hidden>拆开隐藏奖励 ♡</button>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section-shell mood-section" id="mood" aria-labelledby="mood-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> LITTLE MOOD STATION</p><h2 id="mood-title">今天的你，<br class="mobile-break">心情怎么样？</h2></div>
+        <p>不管是什么天气，这里永远有一小片晴天留给你。</p>
+      </div>
+      <div class="mood-panel">
+        <div class="mood-options">
+          <p class="small-label">戳一戳，告诉我今天的心情</p>
+          <div class="mood-buttons" id="moodButtons" role="group" aria-label="选择今天的心情">
+            <button class="mood-button" data-mood="happy" aria-pressed="false"><span class="mood-emoji" aria-hidden="true">☀️</span><span>超级开心</span></button>
+            <button class="mood-button" data-mood="tired" aria-pressed="false"><span class="mood-emoji" aria-hidden="true">☁️</span><span>有点累了</span></button>
+            <button class="mood-button" data-mood="sad" aria-pressed="false"><span class="mood-emoji" aria-hidden="true">🥒</span><span>苦瓜脸啦</span></button>
+            <button class="mood-button" data-mood="miss" aria-pressed="false"><span class="mood-emoji" aria-hidden="true">🌙</span><span>想你啦</span></button>
+          </div>
+          <p class="mood-hint">不用假装开心，真实的你就已经很好了。</p>
+        </div>
+        <div class="mood-response" id="moodResponse" aria-live="polite" aria-atomic="true">
+          <span class="mood-response-icon" id="moodIcon" aria-hidden="true">♡</span>
+          <div>
+            <p class="response-label">给你的小纸条</p>
+            <h3 id="moodHeadline">先抱抱你！</h3>
+            <p id="moodMessage">今天的快乐和不快乐，都可以分一点给我。选一个心情，让我陪陪你吧。</p>
+          </div>
+          <span class="response-doodle" aria-hidden="true">✦</span>
+        </div>
+      </div>
+    </section>
+    <section class="surprise-section" id="surprise" aria-labelledby="surprise-title">
+      <div class="section-shell surprise-inner">
+        <div class="surprise-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <span class="orbit-star star-one">✦</span><span class="orbit-star star-two">✧</span>
+          <div class="message-card message-back"></div>
+          <div class="message-card message-front"><span class="card-tiny">A LITTLE SOMETHING</span><svg viewBox="0 0 95 85"><path d="M47.5 77C32 66 7 48 7 26 7 7 33-1 47.5 20 62-1 88 7 88 26 88 48 63 66 47.5 77Z" fill="#e68383"/><path d="M22 25c-4 8 0 15 5 19" fill="none" stroke="#fff3e9" stroke-width="4" stroke-linecap="round"/><path d="m72 1 4 9 10 2-9 5-1 10-5-9-10-1 9-5z" fill="#e9af55"/></svg><span class="card-handwriting">for you, always.</span></div>
+          <div class="tiny-envelope">♥</div>
+        </div>
+        <div class="surprise-content">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A LITTLE SURPRISE</p>
+          <h2 id="surprise-title">随机掉落的<br><span class="accent">一颗糖。</span></h2>
+          <p class="surprise-description">生活偶尔会很苦，那就给自己加一点甜。每点一次，就收到一句只想说给你听的话。</p>
+          <div class="quote-box" aria-live="polite" aria-atomic="true"><span class="quote-mark" aria-hidden="true">“</span><p id="surpriseQuote">你不用多么特别，你的存在本身就是我的惊喜。</p></div>
+          <button class="button primary" id="drawSurprise"><span aria-hidden="true">✦</span> 再抽一颗糖</button>
+          <span class="draw-count" id="drawCount">已经收到 1 颗糖</span>
+        </div>
+      </div>
+    </section>
+    <section class="section-shell coupon-section" id="coupons" aria-labelledby="coupon-title">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="eyebrow-line"></span> GOOD FOR ONE HAPPY MOMENT</p><h2 id="coupon-title">心动兑换券<span class="accent">.</span></h2></div>
+        <p>拿好你的专属特权，随时可以来找我兑现。<br>没有有效期，只有无限期的偏爱。</p>
+      </div>
+      <div class="coupon-grid" id="couponGrid"></div>
+      <div class="coupon-footnote"><span>♡ 所有券仅作甜蜜约定，兑换记录保存在当前设备。</span><button class="quiet-button" id="resetCoupons" hidden>恢复所有兑换券</button></div>
+    </section>
+    <section class="ending section-shell" aria-labelledby="ending-title">
+      <div class="ending-card">
+        <div class="ending-deco" aria-hidden="true">✧ <span>♡</span> ✧</div>
+        <p class="eyebrow">ONE LAST THING</p>
+        <h2 id="ending-title">王怡览，<br class="mobile-break">我喜欢每一种样子的你。</h2>
+        <p>苦瓜脸也好，好吃鬼也好。<br>你不用成为更好的谁，你就是我想认真喜欢的人。</p>
+        <button class="button primary" id="sendHeart"><span aria-hidden="true">♡</span> 收下一个大大的爱心</button>
+        <p class="ending-feedback" id="heartFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <span>MADE WITH <span class="accent">♥</span> FOR <span id="footerName">YOU</span></span>
+    <a href="#top">再回到今天的开头 <span aria-hidden="true">↑</span></a>
+    <span>喜欢你，不止今天。</span>
+  </footer>
+  <dialog class="dialog" id="letterDialog" aria-labelledby="letterTitle">
+    <div class="dialog-paper">
+      <button class="close-button" aria-label="合上情书" data-close="letterDialog">×</button>
+      <div class="letter-seal" aria-hidden="true">♥</div>
+      <p class="eyebrow">A LETTER FOR YOU</p>
+      <h2 id="letterTitle">给我最喜欢的你</h2>
+      <p class="letter-to" id="letterTo">亲爱的你：</p>
+      <div class="letter-body" id="letterBody"></div>
+      <p class="letter-signature" id="letterSignature">永远偏爱你的人 ♡</p>
+      <button class="button primary" id="closeLetter" data-close="letterDialog">好好收藏这份喜欢 ♡</button>
+    </div>
+  </dialog>
+  <dialog class="dialog coupon-dialog" id="couponDialog" aria-labelledby="couponDialogTitle">
+    <div class="dialog-paper">
+      <button class="close-button" aria-label="关闭兑换券" data-close="couponDialog">×</button>
+      <div class="letter-seal" aria-hidden="true" id="couponDialogIcon">♡</div>
+      <p class="eyebrow">JUST FOR YOU</p>
+      <h2 id="couponDialogTitle">兑换心动</h2>
+      <p id="couponDialogBody"></p>
+      <p class="coupon-confirm-note">确认后，这张券会在此设备标为已兑换。记得把约定告诉我哦。</p>
+      <button class="button primary" id="confirmCoupon">确认兑换 ♡</button>
+      <button class="button text-button cancel-button" data-close="couponDialog">先留着，改天再用</button>
+    </div>
+  </dialog>
+  <dialog class="dialog gallery-dialog" id="galleryDialog" aria-label="查看相册大图">
+    <div class="gallery-dialog-inner">
+      <button type="button" class="close-button" id="closeGallery" aria-label="关闭大图">×</button>
+      <img id="galleryLargeImage" src="assets/gallery/photo-01.jpg" alt="王怡览的收藏照片 1">
+      <div class="gallery-dialog-controls"><button type="button" class="album-round" id="largePrev" aria-label="上一张">‹</button><div><p id="largeNumber">01 / 18</p><p id="largeCaption">先把这份可爱，好好收藏起来。</p></div><button type="button" class="album-round" id="largeNext" aria-label="下一张">›</button></div>
+    </div>
+  </dialog>
+  <dialog class="dialog reward-dialog" id="rewardDialog" aria-labelledby="rewardTitle">
+    <div class="dialog-paper">
+      <button type="button" class="close-button" id="closeReward" aria-label="关闭奖励">×</button>
+      <div class="letter-seal" aria-hidden="true">🍰</div>
+      <p class="eyebrow">SECRET REWARD FOR YOU</p>
+      <h2 id="rewardTitle">好吃鬼，通关啦！</h2>
+      <p>恭喜王怡览获得：一份不限期的专属偏爱。</p>
+      <p class="reward-note">其实糖纸里藏的不是甜品，是我想告诉你：比所有好吃的加起来，还要更喜欢你一点点。</p>
+      <button type="button" class="button primary" id="acceptReward">奖励已收到 ♡</button>
+    </div>
+  </dialog>
+  <div id="heartConfetti" class="confetti" aria-hidden="true"></div>
+  <noscript><p class="noscript">开启 JavaScript 后，就可以拆情书、选心情和抽取小惊喜啦。</p></noscript>
+</body>
+</html>

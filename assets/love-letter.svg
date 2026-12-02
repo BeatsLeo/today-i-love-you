@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="620" viewBox="0 0 640 620" fill="none">
+  <defs>
+    <pattern id="paper" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".5" fill="#a66d57" opacity=".14"/><circle cx="9" cy="8" r=".45" fill="#a66d57" opacity=".10"/></pattern>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.4" fill="#d5aa91" opacity=".35"/></pattern>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="18" stdDeviation="17" flood-color="#9d6558" flood-opacity=".18"/></filter>
+    <filter id="smallshadow" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#a15b5d" flood-opacity=".18"/></filter>
+    <linearGradient id="env" x1="198" y1="300" x2="490" y2="558" gradientUnits="userSpaceOnUse"><stop stop-color="#f1b4b0"/><stop offset="1" stop-color="#e99498"/></linearGradient>
+    <linearGradient id="fold" x1="220" y1="432" x2="453" y2="541" gradientUnits="userSpaceOnUse"><stop stop-color="#f5c4bc"/><stop offset="1" stop-color="#e9a0a1"/></linearGradient>
+    <linearGradient id="heart" x1="50" y1="30" x2="118" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#f1a1a0"/><stop offset="1" stop-color="#d95f69"/></linearGradient>
+  </defs>
+  <circle cx="322" cy="312" r="254" fill="#fbe9df" opacity=".72"/>
+  <circle cx="322" cy="312" r="253" stroke="#e8c9b8" stroke-dasharray="4 10" stroke-width="1.5"/>
+  <circle cx="322" cy="312" r="230" fill="url(#dots)" opacity=".6"/>
+  <path d="M72 371c-24-21-35-4-24 11 13 17 42 12 52-1 15-20-15-31-28-10Z" fill="#efb2ad" opacity=".45"/>
+  <path d="M510 147q25-41 63-49m-48 56q24-14 52-9" stroke="#d39a82" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+  <g stroke="#d19c75" stroke-linecap="round" stroke-width="2.2"><path d="M99 146v31m-15-15h30"/><path d="M540 228v29m-14-15h28"/><path d="M94 470v27m-13-13h26"/><path d="M469 69v25m-12-12h24"/><path d="M552 492v29m-14-15h28"/></g>
+  <g fill="#e4ad64"><path d="m142 104 5 15 15 6-15 5-5 15-6-15-15-5 15-6Z"/><path d="m585 339 4 14 14 5-14 5-4 14-5-14-14-5 14-5Z"/><path d="m53 281 4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/><circle cx="536" cy="113" r="4"/><circle cx="123" cy="417" r="4"/><circle cx="480" cy="551" r="5"/><circle cx="191" cy="72" r="3"/></g>
+  <!-- A postcard tucked behind the envelope -->
+  <g transform="translate(212 93) rotate(-12 143 160)" filter="url(#shadow)">
+    <rect x="4" y="4" width="277" height="332" rx="9" fill="#eecbbb"/>
+    <rect width="277" height="332" rx="9" fill="#fffcf4" stroke="#e6c8b4" stroke-width="2"/>
+    <rect x="14" y="14" width="249" height="304" rx="4" stroke="#d9b8aa" stroke-width="1.2" stroke-dasharray="3 5"/>
+    <rect x="21" y="21" width="235" height="290" fill="url(#paper)"/>
+    <text x="138" y="61" text-anchor="middle" fill="#bd8274" font-size="11" font-family="Georgia,serif" letter-spacing="3">A LITTLE REMINDER</text>
+    <g transform="translate(90 77)">
+      <path d="M50 96C24 78-4 56 2 31 8 7 34 4 50 25 66 4 92 7 98 31 104 56 76 78 50 96Z" fill="#ed9699"/>
+      <path d="M15 30q-4 12 5 20" stroke="#fff6eb" stroke-width="4" stroke-linecap="round"/>
+      <path d="m91 1 3 10 10 3-10 4-3 10-3-10-10-4 10-3Z" fill="#e2aa63"/>
+    </g>
+    <text x="138" y="196" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#995f5a" font-style="italic">you are my</text>
+    <text x="138" y="225" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#b96168" font-weight="bold">favorite.</text>
+    <path d="M98 240Q138 231 179 241" stroke="#d8a18f" stroke-width="2" stroke-linecap="round"/>
+    <text x="138" y="275" text-anchor="middle" font-family="Georgia,serif" font-size="10" letter-spacing="2" fill="#bd8274">ALWAYS &amp; FOREVER</text>
+  </g>
+  <!-- Botanical sprigs -->
+  <g transform="translate(426 107) rotate(17)">
+    <path d="M21 254C38 176 36 99 21 20M27 173C55 117 74 88 94 62M30 202C4 162-10 130-15 93" stroke="#7f9a76" stroke-width="3.2" stroke-linecap="round"/>
+    <g fill="#98ad86"><path d="M34 150Q69 114 70 142 67 163 34 166Z"/><path d="M32 104Q9 63 2 89 0 111 32 122Z"/><path d="M53 117Q38 86 54 86 68 90 62 104Z"/><path d="M79 83Q112 72 104 95 94 109 68 99Z"/><path d="M15 173Q-12 139-25 150-27 170 15 189Z"/><path d="M32 214Q60 184 66 203 62 224 31 226Z"/></g>
+    <g transform="translate(20 16)"><ellipse cy="-16" rx="10" ry="20" fill="#e89499"/><ellipse cy="16" rx="10" ry="20" fill="#e89499"/><ellipse cx="-16" rx="20" ry="10" fill="#f0b5b2"/><ellipse cx="16" rx="20" ry="10" fill="#f0b5b2"/><circle r="9" fill="#e8b865"/></g>
+    <g transform="translate(94 61) scale(.72)"><ellipse cy="-16" rx="11" ry="20" fill="#f1b4b1"/><ellipse cy="16" rx="11" ry="20" fill="#f1b4b1"/><ellipse cx="-16" rx="20" ry="11" fill="#f6c9bd"/><ellipse cx="16" rx="20" ry="11" fill="#f6c9bd"/><circle r="9" fill="#dca860"/></g>
+    <g transform="translate(-15 93) scale(.6)"><ellipse cy="-16" rx="11" ry="20" fill="#edbbb0"/><ellipse cy="16" rx="11" ry="20" fill="#edbbb0"/><ellipse cx="-16" rx="20" ry="11" fill="#ffe1c9"/><ellipse cx="16" rx="20" ry="11" fill="#ffe1c9"/><circle r="9" fill="#e0a85e"/></g>
+  </g>
+  <!-- Open envelope and folded paper -->
+  <g filter="url(#shadow)">
+    <path d="M145 326 320 217 509 325 509 503Q509 522 490 522H164Q145 522 145 503Z" fill="#ce7f86" stroke="#be7078" stroke-width="1.6"/>
+    <path d="M153 325 320 223 501 325 327 446Z" fill="#d58c91"/>
+    <path d="M155 326 320 223 501 325" stroke="#ecb9b6" stroke-width="2"/>
+    <path d="M183 300 467 277Q478 276 479 287L492 447 201 466Z" fill="#fff8ed" stroke="#e4c4b0" stroke-width="1.6"/>
+    <path d="M183 300 467 277Q478 276 479 287L492 447 201 466Z" fill="url(#paper)"/>
+    <path d="M225 335 437 318M228 349 432 333M232 363 387 350" stroke="#e7c4b4" stroke-width="2" stroke-linecap="round"/>
+    <path d="M145 325 326 431 509 325V503Q509 522 490 522H164Q145 522 145 503Z" fill="url(#env)" stroke="#be7078" stroke-width="1.6"/>
+    <path d="M146 516 288 394Q326 365 365 394L508 516" fill="url(#fold)" stroke="#d1848b" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M145 325 326 438 509 325" stroke="#c77781" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M159 507 294 398M495 507 361 398" stroke="#f8c4bd" stroke-width="2" stroke-linecap="round"/>
+    <path d="M163 514H491" stroke="#eca2a3" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(326 434)" filter="url(#smallshadow)">
+      <circle r="32" fill="#bd626b"/>
+      <circle r="27" fill="#ce737c" stroke="#f4afab" stroke-width="1.5"/>
+      <path d="M0 13C-11 6-20-2-16-10-12-19-3-17 0-10 3-17 12-19 16-10 20-2 11 6 0 13Z" fill="#ffd1bf"/>
+    </g>
+    <text x="326" y="493" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="15" fill="#a65c65">sealed with a little love</text>
+  </g>
+  <!-- Floating little hearts -->
+  <g transform="translate(98 224) rotate(-19)" filter="url(#smallshadow)">
+    <path d="M28 61C7 48-15 28 0 11 10-1 24 4 28 16 34 3 48 0 57 11 72 28 50 48 28 61Z" fill="#e9959b" stroke="#d37d84" stroke-width="1.3"/><path d="M10 17q-5 7 1 15" stroke="#fce0cc" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(521 397) rotate(19)" filter="url(#smallshadow)"><path d="M22 47C4 36-11 21 0 8 8-2 18 2 22 12 26 2 37-2 45 8 56 21 40 36 22 47Z" fill="#d98188" stroke="#c66f79" stroke-width="1.2"/><path d="M7 12q-4 6 0 12" stroke="#fbe0cd" stroke-width="2.3" stroke-linecap="round"/></g>
+  <g transform="translate(128 509) rotate(-13)"><rect width="126" height="32" rx="3" fill="#f8e1bf" stroke="#ddbb90" stroke-dasharray="3 3"/><text x="63" y="20" text-anchor="middle" font-family="Georgia,serif" letter-spacing="1.5" font-size="12" fill="#a97860">MADE FOR YOU</text></g>
+  <path d="M266 565q38 15 77 3m-3 15q43 7 83-11" stroke="#d9a591" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
